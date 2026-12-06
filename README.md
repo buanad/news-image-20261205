@@ -23,7 +23,7 @@ This copies `entry.png` to `/output/entry.png` and verifies the copy: PNG signat
 ## Entry
 
 - Bounty: https://make.fun/bounty/news-image-20261205
-- Image: `entry.png` (1024×1024 PNG, 206,981 bytes, drawn with Python + PIL; the entry program itself is standard library only)
+- Image: `entry.png` (1024×1024 PNG, 206,913 bytes, drawn with Python + PIL; the entry program itself is standard library only)
 
 ---
 
